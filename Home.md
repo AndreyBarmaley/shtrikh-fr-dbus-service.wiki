@@ -7,4 +7,4 @@
 * можно настроить для работы через сеть
 
 ### Зависимости:
-* для работы необходим модуль Perl - Device::SerialPort.
+* для работы необходимы модули Device::SerialPort, Time::HiRes, Math::BigInt, Logger::Syslog, Net::DBus
